@@ -1,6 +1,3 @@
-// Абстрактный класс: любое движущееся тело.
-// Создать просто Body нельзя - только его наследников.
-// Body implements Comparable<Body> - тела можно сравнивать по энергии.
 public abstract class Body implements Comparable<Body> {
     private String name;
     private double mass;
@@ -21,7 +18,6 @@ public abstract class Body implements Comparable<Body> {
         this.speed = speed;
     }
 
-    // у каждого наследника своя формула
     public abstract double energy();
 
     // сортировка по возрастанию энергии
